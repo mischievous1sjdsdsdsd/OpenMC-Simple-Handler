@@ -1,0 +1,16 @@
+﻿python : Traceback (most recent call last):
+At line:8 char:78
++ ... NG="utf-8"; python src\pipeline.py "reflectored finite core" --params ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\86177\Downloads\openmc-smart-simulator\src\pipeline.py", line 1340, in <module>
+    main()
+  File "C:\Users\86177\Downloads\openmc-smart-simulator\src\pipeline.py", line 968, in main
+    params = json.load(_fh)
+  File "D:\Games\Python3\lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+  File "D:\Games\Python3\lib\json\__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)

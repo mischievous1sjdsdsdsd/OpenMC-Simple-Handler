@@ -1,0 +1,46 @@
+{
+  "n_points": 75,
+  "LML": 200.22,
+  "length_scales": {
+    "enrichment": {
+      "ls": 0.16,
+      "range": 0.03,
+      "ls_over_range": 5.33
+    },
+    "pitch_cm": {
+      "ls": 3.303,
+      "range": 0.2,
+      "ls_over_range": 16.52
+    },
+    "moderator_T": {
+      "ls": 6924.555,
+      "range": 200.0,
+      "ls_over_range": 34.62
+    },
+    "fuel_T": {
+      "ls": 2520.895,
+      "range": 400.0,
+      "ls_over_range": 6.3
+    },
+    "water_density": {
+      "ls": 3.46,
+      "range": 0.432,
+      "ls_over_range": 8.01
+    }
+  },
+  "note_35pt": "35pt probe had fuel_T ls/range=7.6, mod_T=29.7, enrich=4.75",
+  "cv_5fold": {
+    "MAE_pcm": 33.1,
+    "max_pcm": 120.7,
+    "le100pcm_pct": 95.0,
+    "le200pcm_pct": 100.0
+  },
+  "lopo": {
+    "MAE_pcm": 118.9,
+    "max_pcm": 750.9,
+    "le100pcm_pct": 67.0,
+    "le200pcm_pct": 87.0,
+    "interpretation": "LOPO tests unseen operating points; 119pcm vs 33pcm random-CV exposes束内插值假象"
+  },
+  "verdict": "75pts insufficient for global 5D GP (length scales still degenerate, ls/range all>5); local-slope Route A bypasses this"
+}

@@ -1,0 +1,54 @@
+{
+  "item": "criticality_search",
+  "method": "closed_loop_round_trip",
+  "monotone": true,
+  "round_trip": [
+    {
+      "H0": 80.0,
+      "k0": 1.270375,
+      "H_found": 80.0348,
+      "converged": true,
+      "err_cm": 0.0348,
+      "iterations": 13
+    },
+    {
+      "H0": 150.0,
+      "k0": 1.344772,
+      "H_found": 149.9882,
+      "converged": true,
+      "err_cm": 0.0118,
+      "iterations": 13
+    },
+    {
+      "H0": 220.0,
+      "k0": 1.362799,
+      "H_found": 220.0267,
+      "converged": true,
+      "err_cm": 0.0267,
+      "iterations": 13
+    },
+    {
+      "H0": 300.0,
+      "k0": 1.370461,
+      "H_found": 300.0343,
+      "converged": true,
+      "err_cm": 0.0343,
+      "iterations": 13
+    },
+    {
+      "H0": 360.0,
+      "k0": 1.37328,
+      "H_found": 360.0187,
+      "converged": true,
+      "err_cm": 0.0187,
+      "iterations": 13
+    }
+  ],
+  "k_at_lo": 1.140653,
+  "k_at_hi": 1.374493,
+  "height_bounds": [
+    50.0,
+    399.0
+  ],
+  "note": "forward GP and inverse search share the finite-lattice GP stack; round-trip error is the search convergence floor, not a model error."
+}

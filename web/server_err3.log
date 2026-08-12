@@ -1,0 +1,9 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [04/Aug/2026 13:54:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Aug/2026 13:54:43] "POST /api/parse HTTP/1.1" 200 -
+127.0.0.1 - - [04/Aug/2026 13:54:43] "POST /api/parse HTTP/1.1" 200 -
+127.0.0.1 - - [04/Aug/2026 13:54:50] "POST /api/parse HTTP/1.1" 200 -
+127.0.0.1 - - [04/Aug/2026 13:55:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Aug/2026 13:55:50] "POST /api/run HTTP/1.1" 200 -

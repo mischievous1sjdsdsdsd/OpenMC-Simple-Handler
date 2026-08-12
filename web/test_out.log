@@ -1,0 +1,8 @@
+========================================================
+OpenMC Smart Simulator — Web UI
+  项目根: C:\Users\86177\Downloads\openmc-smart-simulator
+  构型图目录: C:\Users\86177\Downloads\openmc-smart-simulator\web\static\images
+  打开浏览器访问: http://127.0.0.1:5000
+========================================================
+ * Serving Flask app 'web_app'
+ * Debug mode: off

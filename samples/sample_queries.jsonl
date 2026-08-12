@@ -1,0 +1,4 @@
+{"id":"q1","query":"富集度4.5%的UO2燃料棒，轻水慢化，栅距1.26cm，温度600K，算k-eff","expected_path":"case_library_exact","note":"示例查询，命中缓存grid_004"}
+{"id":"q2","query":"富集度4.5%的UO2燃料棒，轻水慢化，栅距1.30cm，温度600K，算k-eff","expected_path":"openmc_execute","note":"新构型，VM真跑"}
+{"id":"q3","query":"3%富集度UO2燃料，轻水慢化剂，栅距1.26cm，温度600K，求keff","expected_path":"case_library_exact","note":"措辞变体，命中grid_001"}
+{"id":"q4","query":"富集度5%的UO2燃料棒，轻水慢化，栅距1.40cm，温度700K，算k-eff","expected_path":"openmc_execute","note":"极端参数组合，需VM跑"}

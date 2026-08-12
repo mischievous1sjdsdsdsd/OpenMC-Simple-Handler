@@ -1,0 +1,64 @@
+{
+  "item": "reflector_savings_albedo",
+  "method": "gp_integration_check",
+  "delta_prior_table": {
+    "H2O": 2.8,
+    "D2O": 20.0,
+    "Graphite": 17.0,
+    "Beryllium": 14.0
+  },
+  "effective_buckling_cases": [
+    {
+      "material": "H2O",
+      "T": 20.0,
+      "B2_bare": 7.615435494667714e-05,
+      "B2_eff": 7.383926888380192e-05,
+      "epsilon": 0.03039991691212185,
+      "delta_cm": 2.799996500702461,
+      "placeholder": true
+    },
+    {
+      "material": "Graphite",
+      "T": 20.0,
+      "B2_bare": 7.615435494667714e-05,
+      "B2_eff": 6.552737087189514e-05,
+      "epsilon": 0.1395453232086722,
+      "delta_cm": 14.047702621804518,
+      "placeholder": true
+    },
+    {
+      "material": "D2O",
+      "T": 30.0,
+      "B2_bare": 7.615435494667714e-05,
+      "B2_eff": 6.287207624377527e-05,
+      "epsilon": 0.17441259547404808,
+      "delta_cm": 18.102965072897327,
+      "placeholder": true
+    },
+    {
+      "material": "Beryllium",
+      "T": 15.0,
+      "B2_bare": 7.615435494667714e-05,
+      "B2_eff": 6.759277579023452e-05,
+      "epsilon": 0.11242402568359222,
+      "delta_cm": 11.059983619432584,
+      "placeholder": true
+    }
+  ],
+  "gp_bare": {
+    "k_eff": 1.37328,
+    "B2": 7.615435494667714e-05,
+    "M2_eff": 65.515
+  },
+  "gp_reflected": {
+    "k_eff": 1.374232,
+    "B2_eff": 6.552737087189514e-05,
+    "B2_bare": 7.615435494667714e-05,
+    "epsilon": 0.1395453232086722,
+    "M2_eff": 65.515,
+    "delta_cm": 14.047702621804518,
+    "placeholder": true,
+    "dk_pcm": 95
+  },
+  "note": "delta is a 1-group physics PRIOR, uncalibrated (0 reflector truth cases in the library). Reflector gain direction and M2-invariance are verified; absolute magnitude awaits VM reflector cases (see methodology doc section 7)."
+}

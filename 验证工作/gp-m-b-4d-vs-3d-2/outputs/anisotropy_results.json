@@ -1,0 +1,62 @@
+{
+  "config": {
+    "enrichment": 0.045,
+    "pitch_cm": 1.26,
+    "temp_K": 600,
+    "water_density": 0.661,
+    "batches": 200,
+    "inactive": 20,
+    "particles": 100000,
+    "openmc_version": "0.15.3"
+  },
+  "k_inf": 1.3830578325280798,
+  "k_inf_std": 0.00021598812156826088,
+  "points": [
+    {
+      "B2_target": 0.00098696044,
+      "B2_actual": 0.0009961035148956003,
+      "N_x": 79,
+      "a_cm": 99.54,
+      "H_equiv_cm": 99.53999999999999,
+      "R_cyl_equiv_cm": 76.19585427153666,
+      "k_inf": 1.3830578325280798,
+      "k_inf_std": 0.00021598812156826088,
+      "k_eff_axial": 1.3085589713629195,
+      "k_eff_axial_std": 0.0002345917145436923,
+      "k_eff_transverse": 1.308910316095256,
+      "k_eff_transverse_std": 0.00022883839346867315,
+      "M2_axial": 57.15468848966891,
+      "M2_axial_std": 0.25227427671508995,
+      "M2_transverse": 56.869871347356835,
+      "M2_transverse_std": 0.24867154853726037,
+      "anisotropy_ratio": 0.995016731788092,
+      "anisotropy_ratio_std": 0.006182120006867763,
+      "gp_reuse_err_rel": -0.004983268211907976,
+      "dk_eff_pcm_this_B2": 35.12504224973907,
+      "dk_eff_pcm_projected_R250": 3.6055226677786036
+    },
+    {
+      "B2_target": 0.00024674011,
+      "B2_actual": 0.0002459033280512417,
+      "N_x": 159,
+      "a_cm": 200.34,
+      "H_equiv_cm": 200.33999999999997,
+      "R_cyl_equiv_cm": 153.35621302752313,
+      "k_inf": 1.3830578325280798,
+      "k_inf_std": 0.00021598812156826088,
+      "k_eff_axial": 1.3624552126191554,
+      "k_eff_axial_std": 0.00021578029259241676,
+      "k_eff_transverse": 1.3628242029198014,
+      "k_eff_transverse_std": 0.00019141316183213716,
+      "M2_axial": 61.49443407659205,
+      "M2_axial_std": 0.9181838530535452,
+      "M2_transverse": 60.376724912399126,
+      "M2_transverse_std": 0.8668234930641963,
+      "anisotropy_ratio": 0.9818242222897636,
+      "anisotropy_ratio_std": 0.020337294706427752,
+      "gp_reuse_err_rel": -0.018175777710236374,
+      "dk_eff_pcm_this_B2": 36.88903949930512,
+      "dk_eff_pcm_projected_R250": 14.137875266242043
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "query": "富集度4.5%的UO2，栅距1.26cm，温度600K",
+    "enrichment": 0.045,
+    "pitch_cm": 1.26,
+    "temp_K": 600.0,
+    "doppler": {
+      "dk_dfuel_T": -4.565,
+      "sigma_pcmK": 0.133,
+      "anchor": {
+        "enrichment": 0.045,
+        "pitch_cm": 1.26,
+        "moderator_T": 600
+      },
+      "anchor_distance": 0.0,
+      "quality": "on_anchor",
+      "n_points": 5
+    }
+  },
+  {
+    "query": "富集度3.3%的UO2，栅距1.26cm，温度590K",
+    "enrichment": 0.033,
+    "pitch_cm": 1.26,
+    "temp_K": 590.0,
+    "doppler": {
+      "dk_dfuel_T": -4.517,
+      "sigma_pcmK": 0.144,
+      "anchor": {
+        "enrichment": 0.035,
+        "pitch_cm": 1.26,
+        "moderator_T": 600
+      },
+      "anchor_distance": 0.083,
+      "quality": "near_anchor",
+      "n_points": 5
+    }
+  },
+  {
+    "query": "富集度3.5%的UO2，栅距1.26cm，温度600K",
+    "enrichment": 0.035,
+    "pitch_cm": 1.26,
+    "temp_K": 600.0,
+    "doppler": {
+      "dk_dfuel_T": -4.517,
+      "sigma_pcmK": 0.144,
+      "anchor": {
+        "enrichment": 0.035,
+        "pitch_cm": 1.26,
+        "moderator_T": 600
+      },
+      "anchor_distance": 0.0,
+      "quality": "on_anchor",
+      "n_points": 5
+    }
+  },
+  {
+    "query": "富集度4.5%的UO2，栅距1.35cm，温度600K",
+    "enrichment": 0.045,
+    "pitch_cm": 1.35,
+    "temp_K": 600.0,
+    "doppler": {
+      "dk_dfuel_T": -3.658,
+      "sigma_pcmK": 0.13,
+      "anchor": {
+        "enrichment": 0.045,
+        "pitch_cm": 1.4,
+        "moderator_T": 600
+      },
+      "anchor_distance": 0.25,
+      "quality": "extrapolated",
+      "n_points": 5
+    }
+  },
+  {
+    "query": "富集度2.5%的UO2，栅距1.26cm，温度560K",
+    "enrichment": 0.025,
+    "pitch_cm": 1.26,
+    "temp_K": 560.0,
+    "doppler": {
+      "dk_dfuel_T": -4.617,
+      "sigma_pcmK": 0.149,
+      "anchor": {
+        "enrichment": 0.025,
+        "pitch_cm": 1.26,
+        "moderator_T": 600
+      },
+      "anchor_distance": 0.2,
+      "quality": "extrapolated",
+      "n_points": 5
+    }
+  }
+]

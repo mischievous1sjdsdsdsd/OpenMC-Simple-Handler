@@ -1,0 +1,23 @@
+{
+  "_readme": "Copy this file to config.local.json and edit only the keys you need. Every key is optional; unset keys fall back to the built-in defaults in config.py. Environment variables (see config.py) take precedence over this file. Path values may be relative (resolved against the project root) or absolute.",
+  "vm_host": "192.168.146.128",
+  "vm_port": 22,
+  "vm_user": "li",
+  "vm_pwd": "123456",
+  "vm_conda_activate": "source ~/miniconda3/etc/profile.d/conda.sh && conda activate openmc-env",
+  "vm_cross_sections": "/home/li/openmc_data/endfb-viii.0-hdf5/cross_sections.xml",
+  "vm_remote_work": "/home/li/openmc_work",
+  "vm_depletion_chain": "/home/li/miniconda3/envs/openmc-env/lib/python3.11/site-packages/openmc_data/depletion/chain_casl_pwr.xml",
+  "llm_server_url": "http://127.0.0.1:8080",
+  "llm_model_dir": "llm/models",
+  "llm_runtime_dir": "llm/runtime",
+  "llm_default_model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "llm_port": 8080,
+  "llm_ngl": 0,
+  "llm_threads": 4,
+  "llm_context": 8192,
+  "data_dir": "data",
+  "case_library_db": "data/case_library.db",
+  "rag_corpus": "data/rag_documents.jsonl",
+  "remote_dir": "work/remote"
+}

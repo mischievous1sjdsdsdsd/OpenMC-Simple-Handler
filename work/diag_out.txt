@@ -1,0 +1,4 @@
+importing web_app...
+IMPORT OK
+param_parser: C:\Users\86177\Downloads\openmc-smart-simulator\src\param_parser.py
+lattice_size= 17 geom= lattice

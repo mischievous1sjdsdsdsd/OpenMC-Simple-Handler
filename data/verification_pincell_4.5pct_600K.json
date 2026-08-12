@@ -1,0 +1,16 @@
+{
+  "case_id": "verify_001",
+  "source": "openmc_real_run_VM_192.168.146.128",
+  "run_date": "2026-07-24",
+  "openmc_version": "0.15.3",
+  "library": "ENDF/B-VIII.0 HDF5",
+  "query_natural_language": "富集度4.5%的UO2燃料棒，轻水慢化，栅距1.26cm，温度600K，算k-eff",
+  "params": {
+    "fuel": "UO2", "enrichment": 0.045, "moderator": "H2O",
+    "pitch_cm": 1.26, "temp_K": 600, "water_density_gcm3": 0.66,
+    "r_fuel_cm": 0.4096, "r_clad_in_cm": 0.418, "r_clad_out_cm": 0.475,
+    "clad": "Zircaloy-4", "geometry": "square_pin_cell_reflective"
+  },
+  "result": {"k_eff": 1.385795, "k_std": 0.001784, "runtime_s": 24.4},
+  "interpretation": "k>1，无限栅元超临界（反射边界=无泄漏），物理合理。真实有限堆因泄漏降至~1.0。"
+}

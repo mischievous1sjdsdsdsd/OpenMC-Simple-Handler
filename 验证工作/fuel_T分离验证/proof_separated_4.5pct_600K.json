@@ -1,0 +1,35 @@
+{
+  "isothermal": {
+    "mode": "infinite",
+    "T": 600.0,
+    "delta_K": 25.0,
+    "k": 1.383457,
+    "k_std": 2.2444379347078903e-05,
+    "dk_dT": -66.062,
+    "sigma_pcmK": 2.429,
+    "significant": true,
+    "sign": "负反馈(稳定，固有安全特性)",
+    "k_plus": 1.363528,
+    "k_minus": 1.396559,
+    "note": "表观等温温度系数：燃料与慢化剂同温，Doppler与慢化剂密度(MTC类)效应合并；分离需独立fuel_T维度(后续)。负值代表温度升高k降低。"
+  },
+  "doppler": {
+    "dk_dfuel_T": -4.565,
+    "sigma_pcmK": 0.133,
+    "anchor": {
+      "enrichment": 0.045,
+      "pitch_cm": 1.26,
+      "moderator_T": 600
+    },
+    "anchor_distance": 0.0,
+    "quality": "on_anchor",
+    "n_points": 5
+  },
+  "mtc": {
+    "dk_dT": -61.497,
+    "sigma_pcmK": 2.433,
+    "note": "moderator-density (MTC-like) term = isothermal - Doppler"
+  },
+  "mode": "infinite_separated",
+  "T": 600.0
+}
